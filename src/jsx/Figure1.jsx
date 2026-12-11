@@ -199,6 +199,7 @@ function App() {
         enabled: false
       },
       exporting: {
+        enabled: false,
         buttons: {
           contextButton: {
             menuItems: ['viewFullscreen', 'separator', 'downloadPNG', 'downloadPDF', 'separator', 'downloadCSV'],
